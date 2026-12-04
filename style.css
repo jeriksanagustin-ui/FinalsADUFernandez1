@@ -1,0 +1,20 @@
+
+:root { --navy: #0f1f3d; --accent: #f59e0b; }
+body { background: #e6f3ff; color: #73adff; }
+.site-nav, .site-footer { background: var(--navy); }
+.site-footer { color: #cbd5e1; }
+.site-nav .nav-link.active { color: var(--accent); }
+.hero { background: linear-gradient(135deg, var(--navy), #2563eb); padding: 6rem 0; }
+.section-title { font-weight: 700; border-left: 6px solid var(--accent); padding-left: .75rem; }
+.btn-accent { background: var(--accent); color: #111827; font-weight: 600; }
+.btn-accent:hover { background: #d97706; color: #111827; }
+.vehicle-card { transition: transform .2s, box-shadow .2s; }
+.vehicle-card:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12); }
+.price { font-size: 1.25rem; font-weight: 700; color: var(--navy); }
+.estimate-box { background: var(--navy); color: #fff; border-radius: 1rem; padding: 2rem; text-align: center; }
+.gallery-item { background: #fff; border-radius: .75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08);color: #000000; }
+.gallery-item img { width: 100%; }
+.gallery-item figcaption { padding: .75rem; text-align: center; }
+.testimonial { background: #fff; border-top: 4px solid var(--accent); border-radius: .5rem; padding: 1.5rem; color: #000000;}
+.contact-card { display: flex; flex-direction: column; background: #fff; border: 2px solid var(--navy); border-radius: .75rem; padding: 2rem; text-align: center; text-decoration: none; color: var(--navy); }
+.contact-card:hover { background: var(--navy); color: #fff; }
